@@ -13,7 +13,9 @@ Any nodes inside an area might have a lot of items, but could contain dangerous 
 public interface  ITangible 
 {
    ...
+
    IntangibleCollection Intangibles { get; } 
+
    ...
 }
 
