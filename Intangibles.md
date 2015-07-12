@@ -23,3 +23,9 @@ public interface IIntangible
      string Description { get; }
 }
 ```
+
+Examples of Intangibles:
+- Temperature
+- Density
+- Surface
+- Quality 
