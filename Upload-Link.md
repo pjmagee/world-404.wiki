@@ -8,11 +8,11 @@ An Upload link represents the link between the brain logic that was uploaded and
 public interface IUploadLink
 {
      IUser User { get; }
-     IHumanic Humaic { get; }
+     IHumanic Humanic { get; }
      IBrain Brain { get; }
 }
 ```
 
-Each game mode will have different rules about how often a player may re-upload a new version of their brain to the same humanic, the ability to upload new versions of a brain will generally scale with the difficulty of the game mode.
+Each game mode will have different rules about how often a player may re-upload a new version of their brain to the same Humanic, the ability to upload new versions of a brain will generally scale with the difficulty of the game mode.
 
-The upload link denotes the connection between the humanic and the user by the Satellite network.
+The upload link denotes the connection between the Humanic and the user by the Satellite network.
