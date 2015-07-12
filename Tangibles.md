@@ -6,7 +6,8 @@ Commands have an energy cost associated to it, depending on the benefits of what
 
 public interface ITangible
 {
-    public CommandsCollection Commands { get; }
+    Guid ID { get; }
+    CommandsCollection Commands { get; }
 }
 ```
 
