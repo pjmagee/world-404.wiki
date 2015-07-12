@@ -7,9 +7,10 @@ A `Node` cannot exist without an `Area`. They may or may not have sibling nodes.
 ```c#
 public interface INode
 {
-    public IArea Area { get; }
-    public INode Siblings { get; }
-    public TangibleCollection Tangibles { get; }
+    Guid ID { get; }
+    IArea Area { get; }
+    INode Siblings { get; }
+    TangibleCollection Tangibles { get; }
     public IntangibleCollection Intangibles { get; }
 }
 ````
