@@ -9,6 +9,7 @@ Areas can contain Tangibles and Intangibles as well as child Areas and child Nod
 ```c#
 public interface IArea
 {
+     Guid ID { get; }
      public IArea Parent { get; }
      public AreaCollection Siblings { get; }
      public AreaCollection Children { get; }
