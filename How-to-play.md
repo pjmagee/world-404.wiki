@@ -1,5 +1,7 @@
-1. Download the sdk.
+Writing logic for a `Brain` requires the World 404 SDK. The software develpment kit provides the bare essentials to writing the logic for a Humanic. 
 
-2. Implement the brain class.
-
-3. Submit your dll.
+1. Download the SDK.
+2. Implement the IBrain interface. Refer to online documentation.
+3. Submit your logic. You may submit an individual `.cs` file or a compiled `.dll`.
+4. Create a Humanic online. Select your Humanic and Pick the Brain the Humanic should use.
+5. When the game begins, you will be able to see the world on the website.
