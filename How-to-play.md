@@ -29,7 +29,7 @@ You may submit an individual `.cs` file or a compiled `.dll`.
 Select your Humanic and Pick the Brain the Humanic should use.
 
 
-5. Watch & Learn
+### 5. Watch & Learn
 
 - When the game begins, you will be able to see the world on the website.
 - See how your Humanic performs and think about what you can do to improve it.
