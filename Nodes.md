@@ -11,7 +11,7 @@ public interface INode
     IArea Area { get; }
     INode Siblings { get; }
     TangibleCollection Tangibles { get; }
-    public IntangibleCollection Intangibles { get; }
+    IntangibleCollection Intangibles { get; }
 }
 ````
 
