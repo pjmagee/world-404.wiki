@@ -16,14 +16,14 @@ Properties on a Humanic:
 public interface IHumanic
 {
      // Inventory of items collected by the Humanic
-     TangibleCollection Tangibles { get; }
+     IEnumerable<ITangible> Tangibles { get; }
 
      // The current location of the Humanic
-     Node Current { get; }
+     INode Current { get; }
 
      // Information could include faction who owns the Humanic, 
      // The name of the Humanic
      // Energy cell capacity
-     IntangibleCollection Intangibles { get; }
+     IEnumerable<IIntangible> Intangibles { get; }
 }
 ```
