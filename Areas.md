@@ -11,12 +11,12 @@ public interface IArea
 {
      Guid ID { get; }
      public IArea Parent { get; }
-     public AreaCollection Siblings { get; }
-     public AreaCollection Children { get; }
+     public IEnumerable<IArea> Siblings { get; }
+     public IEnumerable<Area> Children { get; }
       
-     public NodeCollection Nodes { get; }
+     public IEnumerable<INode> Nodes { get; }
       
-     public TangiblesCollection Tangibles { get; }
-     public IntangiblesCollection Intangibles { get; }
+     public IEnumerable<ITangible> Tangibles { get; }
+     public IEnumerable<IIntangible> Intangibles { get; }
 }
 ```
