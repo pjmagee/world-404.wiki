@@ -14,7 +14,7 @@ public interface  ITangible
 {
    ...
 
-   IntangibleCollection Intangibles { get; } 
+   IEnumerable<IIntangible> Intangibles { get; } 
 
    ...
 }
