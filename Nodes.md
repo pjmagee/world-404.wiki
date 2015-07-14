@@ -9,9 +9,9 @@ public interface INode
 {
     Guid ID { get; }
     IArea Area { get; }
-    INode Siblings { get; }
-    TangibleCollection Tangibles { get; }
-    IntangibleCollection Intangibles { get; }
+    IEnumerable<INode> Siblings { get; }
+    IEnumerable<ITangible> Tangibles { get; }
+    IEnumerable<IIntangible> Intangibles { get; }
 }
 ````
 
