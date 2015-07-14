@@ -11,6 +11,6 @@ If the command was to collect, then the result Tangibles owner will be updated t
 public interface ICommand
 {
     Guid ID { get; }
-    IntangibleCollection Intangibles { get; }
+    IEnumerable<IIntangible> Intangibles { get; }
     void Execute();
 }
